@@ -1,0 +1,7 @@
+{
+  "name": "cds_single_bug-cds",
+  "version": "1.0.0",
+  "devDependencies": {
+    "@sap/cds-dk": "^10.0.1"
+  }
+}
